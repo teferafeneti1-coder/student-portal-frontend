@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 
-const API_URL = import.meta.env.VITE_API_URL || "https://student-portal-backend-odrx.onrender.com";
+const API_BASE = import.meta.env.VITE_API_URL || "https://student-portal-backend-odrx.onrender.com/api/students";
 
 const EMPTY_FORM = {
   username: '',
